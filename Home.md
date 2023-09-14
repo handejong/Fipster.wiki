@@ -7,7 +7,7 @@ Note: If you don't feel like building your own system, a pre-build version of th
 See the "parts_list" Excel sheet on this same Github.
 
 ## Overview
-You are essentially building a rudimentary epifluorescence microscope. A computer (Arduino, or National Instruments pulse generator) generates alternating pulses that trigger LEDs. That same pulse generator produces a pulses that trigger a camera to take pictures of a fiber bundle. Individual fibers are then cropped from these pictures and the pixel intensity is recorded.
+You are essentially building a rudimentary epifluorescence microscope. A computer (Arduino, or National Instruments pulse generator) generates alternating pulses that trigger LEDs. That same pulse generator generates the pulses that trigger a camera to take pictures of a fiber bundle. Individual fibers are then cropped from these pictures and the pixel intensity is recorded.
 
 ## Building process
 ### Step 1, overview of the filter set for a 470/405nm setup:
