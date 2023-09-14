@@ -24,7 +24,7 @@ You are essentially building a rudimentary epifluorescence microscope. A compute
 ![Your objective might be different. See what you can find om Ebay.](https://github.com/handejong/Fipster/blob/master/Images/building_stage_4.jpg?raw=true)
 
 ### Step 5, Install the collimators and the cage:
-The cage is what let's you move the adapter that contains the fiber buncle, this is how you bring the fiber bundle into focus.
+The cage is what let's you move the adapter that contains the fiber bundle, this is how you bring the fiber bundle into focus.
 ![Collimators and the cage](https://github.com/handejong/Fipster/blob/master/Images/building_stage_5.jpg?raw=true)
 
 ### Step 6, Finish building the cage:
