@@ -59,4 +59,5 @@ Essentially you shine light into the fibers, or use the LEDs in combination with
 
 ### Step 10: Prevent light leakage
 A disadvantage of these systems over systems that use a lock-in amplifyer or other modulation is that they are quite sensitive to ambient light. Make sure to make your system completely dark using 3D printed parts, or just black tape and aluminium foil.
+
 ![Overview of a completed setup.](https://github.com/handejong/Fipster/blob/master/Images/complete_setup.jpg?raw=true)
