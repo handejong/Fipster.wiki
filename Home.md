@@ -9,6 +9,8 @@ See the "parts_list" Excel sheet on this same Github.
 ## Overview
 You are essentially building a rudimentary epifluorescence microscope. A computer (Arduino, or National Instruments pulse generator) generates alternating pulses that trigger LEDs. That same pulse generator generates the pulses that trigger a camera to take pictures of a fiber bundle. Individual fibers are then cropped from these pictures and the pixel intensity is recorded.
 
+![schematic of a FIP setup](https://github.com/handejong/Fipster/blob/master/Images/FIP_setup.jpg)
+
 ## Building process
 ### Step 1, overview of the filter set for a 470/405nm setup:
 ![overview of the filters](https://github.com/handejong/Fipster/blob/master/Images/building_stage_1.jpg?raw=true)
