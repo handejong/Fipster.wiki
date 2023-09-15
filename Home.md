@@ -32,3 +32,31 @@ The cage is what let's you move the adapter that contains the fiber bundle, this
 
 ### Step 7: connect the LEDs:
 ![LEDs and a million cables](https://github.com/handejong/Fipster/blob/master/Images/building_stage_7.jpg?raw=true)
+
+### Step 8: connect the electronics:
+If you are using the provided Arduino code, the outputs are by default:
+
+- Camera: 10
+- LED 470: 51
+- LED 405: 50
+
+If you are using an Arduino Uno instead of a Mega, change the outputs for the LEDs in the Arduino code before uploading.
+
+NOTE: currently the Arduino version of the acquisition code works in conjunction with a USB DAQ (NI USB-6001). You split the camera trigger into channel 4 of the DAQ. The reason we do this, is that the internal clock of the NI system is better than that of an Arduino. There are more details about this around line ~512 om the "FIP_acquisition.m" code.
+
+If you are using a NI card that has "counter output channels" such as the NI PCIe-6343, the default channels are:
+
+- Camera: PFI 0
+- LED 470: PFI 2
+- LED 405 PFI 1
+
+To be sure: if you run FIP_acquisition for the first time, the program will print the ports that you should use to the MATLAB command line. To find out how these ports map to the terminals on your breakout board use an overview of the pin layout like the one on page 15 of [this manual](https://www.ni.com/docs/en-US/bundle/pcie-6320-specs/resource/374459d.pdf) (or just Google "PCIe-6320 Pinout").
+
+Regardless of what NI system you are using, the FIP_acquisition code is setup to automatically record all inputs on analog input (AI) channels 0-7. If you are not using all 8 channels, you might see "ghosting" on the unconnected channels. This is not a problem, but you can prevent it by simply connecting the channels that you are not using to ground or by changing the code (see the daq_setup method) to ignore those channels.
+
+### Step 9: Focus the camera
+Essentially you shine light into the fibers, or use the LEDs in combination with something fluorescent. Next you move the camera over the breadboard until you have the fibers in focus. The best is to do this in a dark room. For precise focusing of the fiber bundle, slide the adapter closer or further away from the objective.
+
+### Step 10: Prevent light leakage
+A disadvantage of these systems over systems that use a lock-in amplifyer or other modulation is that they are quite sensitive to ambient light. Make sure to make your system completely dark using 3D printed parts, or just black tape and aluminium foil.
+![Overview of a completed setup.](https://github.com/handejong/Fipster/blob/master/Images/complete_setup.jpg?raw=true)
