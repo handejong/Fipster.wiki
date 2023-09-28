@@ -13,6 +13,9 @@ You are essentially building a rudimentary epifluorescence microscope. A compute
 
 ## Building process
 ### Step 1, overview of the filter set for a 470/405nm setup:
+<a href="https://github.com/handejong/Fipster/blob/master/Images/building_stage_1.jpg" target="_blank">
+    <img src="https://github.com/handejong/Fipster/blob/master/Images/building_stage_1.jpg?raw=true" alt="Description of Image" width="500"></a>
+
 ![overview of the filters](https://github.com/handejong/Fipster/blob/master/Images/building_stage_1.jpg?raw=true)
 
 ### Step 2, Install the dichroic mirrors:
