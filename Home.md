@@ -46,6 +46,13 @@ Installing the filters into the cubes is fairly straightforward. Note that they 
 
 
 ### Step 4, Install the collimator adapters, the lens and the objective:
+The collimators and collimator-adapters serve to hold the fibers that guide the LED light and focus the light into the system. In a future version I want to 3D print of build something that will let me mount the LEDs directly at the filter cubes. Here we use:
+- Collimator [F671SMA-405](https://www.thorlabs.com/thorproduct.cfm?partnumber=F671SMA-405)
+  - I don't think it matters much which wavelength you get for this particular application.
+- Collimator holder [AD11F](https://www.thorlabs.com/thorproduct.cfm?partnumber=AD11F)
+- A 20x objective
+  - New objectives are very expensive. But a lightly beat-up objective from Ebay will to totally fine! Make sure to get an adapter that will let you screw the objective into the filter cube. For instance, for this Nikon PLAN APO (Ebay, $349), I used this adapter [SM1A12](https://www.thorlabs.com/thorproduct.cfm?partnumber=SM1A12).
+ 
 ![Your objective might be different. See what you can find om Ebay.](https://github.com/handejong/Fipster/blob/master/Images/building_stage_4.jpg?raw=true)
 
 ### Step 5, Install the collimators and the cage:
