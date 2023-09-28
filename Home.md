@@ -13,7 +13,7 @@ You are essentially building a rudimentary epifluorescence microscope. A compute
 
 ## Building process
 ### Step 1, overview of the filter set for a 470/405nm setup:
-Start by assembling the filter sets in the filter cubes. In this example we are using a standard set to look at a GFP-derived sensor.:
+Start by assembling the filter sets and the filter cubes. In this example we are using a standard set to look at a GFP-derived sensor.:
 - Filter cubes: [DFM1](https://www.thorlabs.com/thorproduct.cfm?partnumber=DFM1). 
   - As a cost-saving measure, it is possible to 3D print these cubes, the CAT files are on the ThorLabs website.
 - 405nm excitation bandpass filter [FBH405-10](https://www.thorlabs.com/thorproduct.cfm?partnumber=FBH405-10)
@@ -27,18 +27,23 @@ Start by assembling the filter sets in the filter cubes. In this example we are 
 
 The precise filter set will depend on your particular needs and the fluorophore you are interested in. Note that Thorlabs or other supliers will often sell you a complete filter set at a discount, so you don't have to to mix-and-match yourself. For instance, see the bottom of the page [here](https://www.thorlabs.com/newgrouppage9.cfm?objectgroup_id=2990).
 
-Installing the filters into the cubes is fairly straightforward. The only thing you have to take care of is not to break the dichroic mirrors when you insert them. You prevent this from happening by properly loosening the 'clips' that are inside the cubes. Also note that all filters have a preferred light direction which is indicated by an arrow.
-
 <a href="https://github.com/handejong/Fipster/blob/master/Images/building_stage_1.jpg" target="_blank">
-    <img src="https://github.com/handejong/Fipster/blob/master/Images/building_stage_1.jpg?raw=true" alt="Description of Image" width="800"></a>
-
+    <img src="https://github.com/handejong/Fipster/blob/master/Images/building_stage_1.jpg?raw=true" alt="Overview of the filter set" width="800"></a><br>
+(Click on the image for a larger version.)
 
 ### Step 2, Install the dichroic mirrors:
-![Installing the dichroic mirrors (don't break them).](https://github.com/handejong/Fipster/blob/master/Images/building_stage_2.jpg?raw=true)
+After you undo the setscrew using a hex key, you should be able to take out the inserts of the filter cubes. If you cant, your filters might be screwed too deep into the cubes (which is why we recommend that you install the mirrors first). When inserting the dichroic mirrors into the insert, make sure not to break them. You prevent this from happening by properly loosening the 'clips' that are inside the cubes using a small Phillips screwdriver.
+
+<a href="https://github.com/handejong/Fipster/blob/master/Images/building_stage_2.jpg" target="_blank">
+    <img src="https://github.com/handejong/Fipster/blob/master/Images/building_stage_2.jpg?raw=true" alt="Installing the dichroic mirrors (don't break them)." width="800"></a>
+
 
 ### Step 3, Install other filters:
-***note:*** It is possible to 3D print these cubes. The 3D CAT files are on the Thorlabs product website.
-![Nice clean filter cubes.](https://github.com/handejong/Fipster/blob/master/Images/building_stage_3.jpg?raw=true)
+Installing the filters into the cubes is fairly straightforward. Note that they have a preferred light direction which is indicated by an arrow.
+
+<a href="https://github.com/handejong/Fipster/blob/master/Images/building_stage_3.jpg" target="_blank">
+    <img src="https://github.com/handejong/Fipster/blob/master/Images/building_stage_3.jpg?raw=true" alt="Nice clean filter cubes." width="800"></a>
+
 
 ### Step 4, Install the collimator adapters, the lens and the objective:
 ![Your objective might be different. See what you can find om Ebay.](https://github.com/handejong/Fipster/blob/master/Images/building_stage_4.jpg?raw=true)
