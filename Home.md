@@ -13,10 +13,25 @@ You are essentially building a rudimentary epifluorescence microscope. A compute
 
 ## Building process
 ### Step 1, overview of the filter set for a 470/405nm setup:
-<a href="https://github.com/handejong/Fipster/blob/master/Images/building_stage_1.jpg" target="_blank">
-    <img src="https://github.com/handejong/Fipster/blob/master/Images/building_stage_1.jpg?raw=true" alt="Description of Image" width="500"></a>
+Start by assembling the filter sets in the filter cubes. In this example we are using a standard set to look at a GFP-derived sensor.:
+- Filter cubes: [DFM1](https://www.thorlabs.com/thorproduct.cfm?partnumber=DFM1). 
+  - As a cost-saving measure, it is possible to 3D print these cubes, the CAT files are on the ThorLabs website.
+- 405nm excitation bandpass filter [FBH405-10](https://www.thorlabs.com/thorproduct.cfm?partnumber=FBH405-10)
+  - If you use wider bandpass filters (say 35nm) you can get higher light output, but it's easy to get cross-channel leakage on multi-color setups.
+- 470nm excitation bandpass filter [FBH470-10](https://www.thorlabs.com/thorproduct.cfm?partnumber=FBH470-10)
+- Longpass filter (dichroic) [DMLP435R](https://www.thorlabs.com/thorproduct.cfm?partnumber=DMLP425R)
+  - This will reflect 405nm light and so blend 470nm and 405nm light.
+- Longpass filter (dichroic) [FF495-Di03](https://www.idex-hs.com/store/product-detail/ff495_di03_25x36/fl-007145)
+  - This will reflect 405nm and 470nm excitation light <i>into</i> the brain while letting the 510nm (GFP Emission) light pass through to the detector.
+- A 525nm emission bandpass filter [MF525-39](https://www.thorlabs.com/thorproduct.cfm?partnumber=MF525-39)
 
-![overview of the filters](https://github.com/handejong/Fipster/blob/master/Images/building_stage_1.jpg?raw=true)
+The precise filter set will depend on your particular needs and the fluorophore you are interested in. Note that Thorlabs or other supliers will often sell you a complete filter set at a discount, so you don't have to to mix-and-match yourself. For instance, see the bottom of the page [here](https://www.thorlabs.com/newgrouppage9.cfm?objectgroup_id=2990).
+
+Installing the filters into the cubes is fairly straightforward. The only thing you have to take care of is not to break the dichroic mirrors when you insert them. You prevent this from happening by properly loosening the 'clips' that are inside the cubes. Also note that all filters have a preferred light direction which is indicated by an arrow.
+
+<a href="https://github.com/handejong/Fipster/blob/master/Images/building_stage_1.jpg" target="_blank">
+    <img src="https://github.com/handejong/Fipster/blob/master/Images/building_stage_1.jpg?raw=true" alt="Description of Image" width="800"></a>
+
 
 ### Step 2, Install the dichroic mirrors:
 ![Installing the dichroic mirrors (don't break them).](https://github.com/handejong/Fipster/blob/master/Images/building_stage_2.jpg?raw=true)
