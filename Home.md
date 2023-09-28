@@ -51,7 +51,8 @@ The collimators and collimator-adapters serve to hold the fibers that guide the 
   - I don't think it matters much which wavelength you get for this particular application.
 - Collimator holder [AD11F](https://www.thorlabs.com/thorproduct.cfm?partnumber=AD11F)
 - A 20x objective
-  - New objectives are very expensive. But a lightly beat-up objective from Ebay will to totally fine! Make sure to get an adapter that will let you screw the objective into the filter cube. For instance, for this Nikon PLAN APO (Ebay, $349), I used this adapter [SM1A12](https://www.thorlabs.com/thorproduct.cfm?partnumber=SM1A12).
+  - New objectives are very expensive. But a lightly beat-up objective from Ebay will do totally fine! Make sure to get an adapter that will let you screw the objective into the filter cube. For instance, for this Nikon PLAN APO (Ebay, $349), I used this adapter [SM1A12](https://www.thorlabs.com/thorproduct.cfm?partnumber=SM1A12).
+
  
 ![Your objective might be different. See what you can find om Ebay.](https://github.com/handejong/Fipster/blob/master/Images/building_stage_4.jpg?raw=true)
 
