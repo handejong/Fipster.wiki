@@ -52,7 +52,7 @@ The collimators and collimator-adapters serve to hold the fibers that guide the 
 - Collimator holder [AD11F](https://www.thorlabs.com/thorproduct.cfm?partnumber=AD11F)
 - A 20x objective
   - New objectives are very expensive. But a lightly beat-up objective from Ebay will do totally fine! Make sure to get an adapter that will let you screw the objective into the filter cube. For instance, for this Nikon PLAN APO (Ebay, $349), I used this adapter [SM1A12](https://www.thorlabs.com/thorproduct.cfm?partnumber=SM1A12).
-- The exact lens that you will be using depends on the size of the fiber bundle that you want to image (use a calculate like [this one](https://www.flir.com/iis/machine-vision/lens-calculator/). Here I use [AC254-100](https://www.thorlabs.com/thorproduct.cfm?partnumber=AC254-100-A). Which is fine for a two-fiber setup (one fiber is slightly off-screen, but that is fine).
+- The exact lens that you will be using depends on the size of the fiber bundle that you want to image (use a calculator like [this one](https://www.flir.com/iis/machine-vision/lens-calculator/)). Here I use [AC254-100](https://www.thorlabs.com/thorproduct.cfm?partnumber=AC254-100-A). Which is fine for a two-fiber setup (one fiber is slightly off-screen, but that is fine).
 
  
 ![Your objective might be different. See what you can find om Ebay.](https://github.com/handejong/Fipster/blob/master/Images/building_stage_4.jpg?raw=true)
