@@ -59,11 +59,20 @@ The collimators and collimator-adapters serve to hold the fibers that guide the 
 
 
 ### Step 5, Install the collimators and the cage:
-The cage is what let's you move the adapter that contains the fiber bundle, this is how you bring the fiber bundle into focus.
-![Collimators and the cage](https://github.com/handejong/Fipster/blob/master/Images/building_stage_5.jpg?raw=true)
+The cage is what let's you move the adapter that contains the fiber bundle, this is how you bring the fiber bundle into focus. It consists of:
+- 4x Cage Assembly Rod [ER4](https://www.thorlabs.com/thorproduct.cfm?partnumber=ER4)
+- Cage plate [CP33](https://www.thorlabs.com/thorproduct.cfm?partnumber=CP33)
+- SMA Fiber Adapter Plate [SM1SMA](https://www.thorlabs.com/thorproduct.cfm?partnumber=SM1SMA#ad-image-0)
+
+<a href="https://github.com/handejong/Fipster/blob/master/Images/building_stage_5.jpg" target="_blank">
+    <img src="https://github.com/handejong/Fipster/blob/master/Images/building_stage_5.jpg?raw=true" alt="Collimators and the cage" width="800"></a> 
 
 ### Step 6, Finish building the cage:
-![Complete cage](https://github.com/handejong/Fipster/blob/master/Images/building_stage_6.jpg?raw=true)
+After putting the cage together, you can do fine focus adjustments of the fiber bundle by undoing the set screws on the CP33 cage plate and moving it closer or further away from the objective.
+
+<a href="https://github.com/handejong/Fipster/blob/master/Images/building_stage_6.jpg" target="_blank">
+    <img src="https://github.com/handejong/Fipster/blob/master/Images/building_stage_6.jpg?raw=true" alt="Complete cage" width="800"></a> 
+
 
 ### Step 7: connect the LEDs:
 ![LEDs and a million cables](https://github.com/handejong/Fipster/blob/master/Images/building_stage_7.jpg?raw=true)
