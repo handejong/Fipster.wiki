@@ -54,8 +54,9 @@ The collimators and collimator-adapters serve to hold the fibers that guide the 
   - New objectives are very expensive. But a lightly beat-up objective from Ebay will do totally fine! Make sure to get an adapter that will let you screw the objective into the filter cube. For instance, for this Nikon PLAN APO (Ebay, $349), I used this adapter [SM1A12](https://www.thorlabs.com/thorproduct.cfm?partnumber=SM1A12).
 - The exact lens that you will be using depends on the size of the fiber bundle that you want to image (use a calculator like [this one](https://www.flir.com/iis/machine-vision/lens-calculator/)). Here I use [AC254-100](https://www.thorlabs.com/thorproduct.cfm?partnumber=AC254-100-A). Which is fine for a two-fiber setup (one fiber is slightly off-screen, but that is ok).
 
- 
-![Your objective might be different. See what you can find om Ebay.](https://github.com/handejong/Fipster/blob/master/Images/building_stage_4.jpg?raw=true)
+<a href="https://github.com/handejong/Fipster/blob/master/Images/building_stage_4.jpg" target="_blank">
+    <img src="https://github.com/handejong/Fipster/blob/master/Images/building_stage_4.jpg?raw=true" alt="Your objective might be different. See what you can find om Ebay." width="800"></a> 
+
 
 ### Step 5, Install the collimators and the cage:
 The cage is what let's you move the adapter that contains the fiber bundle, this is how you bring the fiber bundle into focus.
@@ -94,4 +95,6 @@ Essentially you shine light into the fibers, or use the LEDs in combination with
 ### Step 10: Prevent light leakage
 A disadvantage of these systems over systems that use a lock-in amplifyer or other modulation is that they are quite sensitive to ambient light. Make sure to make your system completely dark using 3D printed parts, or just black tape and aluminium foil.
 
-![Overview of a completed setup.](https://github.com/handejong/Fipster/blob/master/Images/complete_setup.jpg?raw=true)
+<a href="https://github.com/handejong/Fipster/blob/master/Images/complete_setup.jpg" target="_blank">
+    <img src="https://github.com/handejong/Fipster/blob/master/Images/complete_setup.jpg?raw=true" alt="Overview of a completed setup." width="800"></a> 
+
